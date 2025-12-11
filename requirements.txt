@@ -1,0 +1,30 @@
+# Data Weaver - Weather & Food Orders Dashboard
+# Requirements for AI for Bharat Week-3 Project
+
+# Core Data Processing
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Web Dashboard
+streamlit>=1.28.0
+plotly>=5.15.0
+
+# Data Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Jupyter Notebook Support
+jupyter>=1.0.0
+ipykernel>=6.15.0
+
+# Date/Time Handling
+python-dateutil>=2.8.0
+
+# Optional: Enhanced Performance
+# fastparquet>=0.8.0  # For faster parquet file handling
+# openpyxl>=3.0.0     # For Excel file support
+
+# Development Tools (Optional)
+# pytest>=7.0.0       # For unit testing
+# black>=22.0.0       # For code formatting
+# flake8>=5.0.0       # For code linting

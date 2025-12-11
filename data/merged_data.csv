@@ -1,0 +1,24 @@
+date,total_orders,total_revenue,avg_order_value,order_value_std,unique_restaurants,temp,humidity,wind_speed,weather_main,temp_category,weather_severity,revenue_per_restaurant,orders_per_restaurant,is_rainy,is_hot,is_humid
+2024-11-01,4,122.75,30.69,10.58,3,28.5,65,12.3,Clear,Warm,1,40.916666666666664,1.3333333333333333,False,False,False
+2024-11-02,4,144.7,36.17,13.22,4,26.8,72,8.7,Partly Cloudy,Warm,2,36.175,1.0,False,False,False
+2024-11-03,4,141.9,35.48,8.03,4,24.2,78,15.2,Rainy,Cool,4,35.475,1.0,True,False,True
+2024-11-04,4,147.1,36.78,7.92,4,22.1,85,18.9,Rainy,Cool,4,36.775,1.0,True,False,True
+2024-11-05,4,148.2,37.05,11.21,4,25.7,68,10.4,Cloudy,Warm,3,37.05,1.0,False,False,False
+2024-11-06,4,136.4,34.1,8.16,4,29.3,58,7.8,Clear,Warm,1,34.1,1.0,False,False,False
+2024-11-07,4,160.4,40.1,7.38,4,31.2,52,9.1,Clear,Hot,1,40.1,1.0,False,True,False
+2024-11-08,4,135.7,33.92,7.56,4,27.9,70,11.6,Partly Cloudy,Warm,2,33.925,1.0,False,False,False
+2024-11-09,4,159.7,39.92,5.35,4,23.4,82,16.7,Rainy,Cool,4,39.925,1.0,True,False,True
+2024-11-10,4,140.9,35.22,7.21,4,21.8,88,20.3,Thunderstorm,Cool,5,35.225,1.0,True,False,True
+2024-11-11,4,143.6,35.9,9.24,4,24.6,75,13.5,Cloudy,Cool,3,35.9,1.0,False,False,False
+2024-11-12,4,157.6,39.4,6.27,4,28.1,62,8.9,Clear,Warm,1,39.4,1.0,False,False,False
+2024-11-13,4,140.1,35.02,4.82,4,30.4,55,6.2,Clear,Hot,1,35.025,1.0,False,True,False
+2024-11-14,4,148.3,37.08,9.11,4,26.3,69,12.1,Partly Cloudy,Warm,2,37.075,1.0,False,False,False
+2024-11-15,4,142.9,35.72,7.2,4,22.7,81,17.4,Rainy,Cool,4,35.725,1.0,True,False,True
+2024-11-16,4,143.0,35.75,8.36,4,20.9,89,22.1,Thunderstorm,Cool,5,35.75,1.0,True,False,True
+2024-11-17,4,154.8,38.7,6.17,4,25.2,73,14.8,Cloudy,Warm,3,38.7,1.0,False,False,False
+2024-11-18,4,142.1,35.52,5.28,4,29.7,59,7.3,Clear,Warm,1,35.525,1.0,False,False,False
+2024-11-19,4,142.3,35.58,7.87,4,32.1,48,5.6,Clear,Hot,1,35.575,1.0,False,True,False
+2024-11-20,4,158.8,39.7,6.06,4,27.5,66,10.7,Partly Cloudy,Warm,2,39.7,1.0,False,False,False
+2024-11-21,4,142.6,35.65,6.14,4,24.8,77,15.9,Rainy,Cool,4,35.65,1.0,True,False,True
+2024-11-22,4,141.5,35.38,8.91,4,23.6,83,19.2,Rainy,Cool,4,35.375,1.0,True,False,True
+2024-11-23,2,79.1,39.55,2.76,2,26.4,71,11.3,Cloudy,Warm,3,39.55,1.0,False,False,False
